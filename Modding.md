@@ -19,7 +19,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2261818426
             "name": "Apple Tree",
             "reward_item": "woodplanks",
             "logs_amount": 9, // how many logs will spawn after bringing down tree
-            "planks_per_log": 4, // how many woodplanks a log yields 
+            //"planks_per_log": 4, // how many woodplanks a log yields 
             "tree_chop_amount": 5, // how many chops to bring down the tree
             "log_chop_amount": 4, // how many chops to get planks from log
             "growth_duration": 3.0, // until mature status reached (+randomness)
