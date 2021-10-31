@@ -32,12 +32,13 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2261818426
         "cell_width": 185, // Texture size: [0, 0] -> Texture rectangle: 0,0 to 185, 185
         "cell_height": 185,
         "texture_regions": {
-            "normal": [
-                [0, 0], // Animation (when more than 1 entry)
+            "sprout": [],
+            "sapling ": [],
+            "pole": [],
+            "mature": [
+                [0, 0],
                 [0, 1]
             ],
-            "small": [],
-            "medium": [],
             "wind": [],
             "no_leaves": [],
             "idle": [],
