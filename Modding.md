@@ -8,6 +8,64 @@ All config files are using json.
 
 ### How to add tiles
 
+```JSON
+	"sand_tiles": {
+        "type": "tile",
+	"variant": "sand",
+	"shadow_tiles": 5,
+	"height_chevrons_enabled": true,
+        "cell_width": 30, 
+        "cell_height": 16,
+
+	"texture_regions": {
+		"texture": "sand_tiles",
+		"no_shadow": {
+			"start": [0, 0],
+			"end": [11, 15]
+		},
+		"1": {
+			"start": [12, 0],
+			"end": [19, 15]
+		},
+		"2": {
+			"start": [20, 0],
+			"end": [23, 15]
+		},
+		"3": {
+			"start": [24, 0],
+			"end": [27, 15]
+		},
+		"4": {
+			"start": [28, 0],
+			"end": [31, 15]
+		}
+	},
+	"chevrons_regions": {
+		"chevron_texture": "sand_chevrons",
+		"no_shadow": {
+			"start": [0, 0],
+			"end": [11, 15]
+		},
+		"1": {
+			"start": [12, 0],
+			"end": [19, 15]
+		},
+		"2": {
+			"start": [20, 0],
+			"end": [23, 15]
+		},
+		"3": {
+			"start": [24, 0],
+			"end": [27, 15]
+		},
+		"4": {
+			"start": [28, 0],
+			"end": [31, 15]
+		}
+	}
+}
+```
+
 ### How to add trees
 
 https://steamcommunity.com/sharedfiles/filedetails/?id=2261818426
