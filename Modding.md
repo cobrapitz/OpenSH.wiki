@@ -17,7 +17,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=2261818426
 "example_tree": {
         "data": {
             "name": "Apple Tree",
-            "reward_item": "woodplanks",
+            "resource": "woodplanks",
             "logs_amount": 9, // how many logs will spawn after bringing down tree
             //"planks_per_log": 4, // how many woodplanks a log yields 
             "tree_chop_amount": 5, // how many chops to bring down the tree
