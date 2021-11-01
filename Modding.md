@@ -6,62 +6,21 @@ The base game will be built using mods.
 All config files are using json.
 
 
-### How to add tiles
+### How to add ground-, chevron- and hill-tiles
 
 ```JSON
-	"sand_tiles": {
-        "type": "tile",
+"sand": {
+	"type": "tile",
 	"variant": "sand",
-	"shadow_tiles": 5,
-	"height_chevrons_enabled": true,
-        "cell_width": 30, 
-        "cell_height": 16,
-
-	"texture_regions": {
+	"height_chevrons_enabled": true, // important for map editor; if enabled, tiles can be elevated and then use the "hills" texture
+	"chevrons": "sand_chevrons", // chevrons are the images below tiles, which will be shown below a tile if elevated
+	"hills": "sand_hills",
+	"ground_texture_data": {  // only at height 0
+		"cell_width": 30, 
+		"cell_height": 21,
 		"texture": "sand_tiles",
-		"no_shadow": {
-			"start": [0, 0],
-			"end": [11, 15]
-		},
-		"1": {
-			"start": [12, 0],
-			"end": [19, 15]
-		},
-		"2": {
-			"start": [20, 0],
-			"end": [23, 15]
-		},
-		"3": {
-			"start": [24, 0],
-			"end": [27, 15]
-		},
-		"4": {
-			"start": [28, 0],
-			"end": [31, 15]
-		}
-	},
-	"chevrons_regions": {
-		"chevron_texture": "sand_chevrons",
-		"no_shadow": {
-			"start": [0, 0],
-			"end": [11, 15]
-		},
-		"1": {
-			"start": [12, 0],
-			"end": [19, 15]
-		},
-		"2": {
-			"start": [20, 0],
-			"end": [23, 15]
-		},
-		"3": {
-			"start": [24, 0],
-			"end": [27, 15]
-		},
-		"4": {
-			"start": [28, 0],
-			"end": [31, 15]
-		}
+		"start": [0, 0], // from 0, 0 -> 9, 0 => 10 variations
+		"end": [10, 0]
 	}
 }
 ```
